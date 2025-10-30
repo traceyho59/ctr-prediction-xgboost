@@ -1,0 +1,18 @@
+# Navigate to your project folder
+cd path/to/ctr-prediction-xgboost
+
+# Initialize git repository
+git init
+
+# Add all files
+git add .
+
+# Commit files
+git commit -m "Initial commit: CTR prediction XGBoost project"
+
+# Add remote repository (replace YOUR_USERNAME with your GitHub username)
+git remote add origin https://github.com/YOUR_USERNAME/ctr-prediction-xgboost.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
